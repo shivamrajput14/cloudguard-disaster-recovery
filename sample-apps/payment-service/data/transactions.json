@@ -1,0 +1,17 @@
+{
+  "application": "Payment Service",
+  "transactions": [
+    {
+      "id": "TXN001",
+      "amount": 1500,
+      "currency": "INR",
+      "status": "completed"
+    },
+    {
+      "id": "TXN002",
+      "amount": 2500,
+      "currency": "INR",
+      "status": "completed"
+    }
+  ]
+}

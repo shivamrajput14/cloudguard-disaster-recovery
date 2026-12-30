@@ -6,6 +6,8 @@ from fastapi.middleware.cors import CORSMiddleware
 from backend.app.core.config import settings
 from backend.app.core.logging import configure_logging, get_logger
 from backend.app.api.v1.health import router as health_router
+from backend.app.api.v1.applications import router as applications_router
+from backend.app.api.v1.workspaces import router as workspaces_router
 from backend.app.db.database import engine
 
 
@@ -56,6 +58,10 @@ app.include_router(
     prefix=settings.api_prefix,
 )
 
+app.include_router(
+    applications_router,
+    prefix=settings.api_prefix,
+)
 
 @app.get("/", tags=["General"])
 def root():
@@ -69,3 +75,6 @@ def root():
         "status": "running",
         "documentation": "/docs",
     }
+
+
+app.include_router(workspaces_router, prefix=settings.api_prefix)
