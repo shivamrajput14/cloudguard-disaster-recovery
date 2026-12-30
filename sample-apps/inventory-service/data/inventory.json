@@ -1,0 +1,15 @@
+{
+  "application": "Inventory Service",
+  "products": [
+    {
+      "id": "PRD001",
+      "name": "Laptop",
+      "quantity": 25
+    },
+    {
+      "id": "PRD002",
+      "name": "Monitor",
+      "quantity": 50
+    }
+  ]
+}
