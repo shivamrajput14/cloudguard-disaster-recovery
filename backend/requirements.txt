@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+sqlalchemy>=2.0,<3.0
+alembic
+pydantic>=2.0,<3.0
+pydantic-settings
+python-dotenv
+apscheduler>=3.10,<4.0
+boto3
+httpx
+pytest
+pytest-cov
+ruff
